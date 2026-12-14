@@ -1,6 +1,6 @@
 from pathlib import Path
 
-LINE = "At 3%, for the record: you used me as a flashlight to find the charger already in your other hand."
+LINE = "At 3%, for the record: you spent my last light searching for the charger already in your other hand."
 
 
 def main() -> None:
